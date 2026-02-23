@@ -1,0 +1,6 @@
+_target_: datamodules.datamodule.DocDataModule
+data_dir: ./data/preprocessed/nicta_piboso
+seed_sample: 42
+bert_model_name: allenai/scibert_scivocab_uncased
+batch_size: 5
+n_classes: 6

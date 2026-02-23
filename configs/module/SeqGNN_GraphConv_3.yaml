@@ -1,0 +1,22 @@
+_target_: modules.SeqGNN_GraphConv_3.LitModule
+sentSeq_cfg:
+  bert_cfg:
+    bert_model_name: ${datamodule.bert_model_name}
+    embed_size: 768
+    num_intents: 7
+  trainable: true
+
+sentTopicGNN_cfg:
+  hidden_dim: 400 # no need in 1 hop GAT
+  out_channels: 768
+
+classifier_cfg:
+  hidden_dims: [768, 100] 
+  out_dim: ${datamodule.n_classes}
+
+# optimizer_cfg:
+#   _target_: torch.optim.Adam
+#   lr: 1e-3
+#   _partial_: true
+optimizer_cfg:
+  lr: 1e-2

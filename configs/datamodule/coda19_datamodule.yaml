@@ -1,0 +1,6 @@
+_target_: datamodules.datamodule.DocDataModule
+data_dir: ./data/preprocessed/CODA19_full
+seed_sample: 42
+bert_model_name: allenai/scibert_scivocab_uncased
+batch_size: 40
+n_classes: 5
